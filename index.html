@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cine-Roxo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">CINE ROXO</div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#carousel">Em Cartaz</a></li>
+                <li><a href="#programacao">Programação</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="carousel" class="hero-carousel">
+
+        <div id="slide-1" class="carousel-slide active">
+            <img src="Imgs/Psicose 1960 - Poster.jpg" class="slide-img" alt="Psicose, 1960">
+
+            <div class="slide-content">
+                <h2>Psicose, 1960</h2>
+                <p>Uma fugitiva se hospeda no motel do reservado Norman Bates, descobrindo os segredos mortais de sua mãe e do lugar.</p>
+
+                <div class="showtimes">
+                    <a href="javascript:void(0)" class="time-slot">Hoje, 14:10 (2D)</a>
+                    <a href="javascript:void(0)" class="time-slot">Hoje, 17:00 (2D)</a>
+                    <a href="javascript:void(0)" class="time-slot">Hoje, 19:30 (XD)</a>
+                    <a href="javascript:void(0)" class="time-slot">Hoje, 22:00 (2D)</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="slide-2" class="carousel-slide">
+            <img src="Imgs/O Mágico de Oz 1939 - Poster.jpg" class="slide-img" alt="O Mágico de Oz, 1939">
+
+            <div class="slide-content">
+                <h2>O Mágico de Oz, 1939</h2>
+                <p>A jovem Dorothy é levada por um ciclone para uma terra mágica onde busca um mago para ajudá-la a voltar para casa.</p>
+
+                <div class="showtimes">
+                    <a href="javascript:void(0)" class="time-slot">Hoje, 15:00 (2D)</a>
+                    <a href="javascript:void(0)" class="time-slot">Hoje, 18:00 (2D)</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="slide-3" class="carousel-slide">
+            <img src="Imgs/Frankenstein 1931 - Poster.jpg" class="slide-img" alt="Frankenstein, 1931">
+
+            <div class="slide-content">
+                <h2>Frankenstein, 1931</h2>
+                <p>Um cientista cria vida a partir de partes de corpos, mas o monstro resultante é rejeitado e aterroriza a população.</p>
+
+                <div class="showtimes">
+                    <a href="javascript:void(0)" class="time-slot">Hoje, 21:00 (XD)</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="slide-4" class="carousel-slide">
+            <img src="Imgs/O Bebê de Rosemary 1968 - Poster.jpg" class="slide-img" alt="O Bebê de Rosemary, 1968">
+
+            <div class="slide-content">
+                <h2>O Bebê de Rosemary, 1968</h2>
+                <p>Uma mulher grávida em um novo apartamento suspeita que seus vizinhos, e o marido, têm planos satânicos para seu bebê.</p>
+
+                <div class="showtimes">
+                    <a href="javascript:void(0)" class="time-slot">Hoje, 20:00 (2D)</a>
+                    <a href="javascript:void(0)" class="time-slot">Hoje, 23:30 (XD)</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="slide-5" class="carousel-slide">
+            <img src="imgs/O Exorcista 1973 - Poster.jpg" class="slide-img" alt="O Exorcista, 1973">
+
+            <div class="slide-content">
+                <h2>O Exorcista, 1973</h2>
+                <p>Dois padres enfrentam uma possessão demoníaca violenta para salvar uma menina de 12 anos em Georgetown.</p>
+
+                <div class="showtimes">
+                    <a href="javascript:void(0)" class="time-slot">Hoje, 16:00 (2D)</a>
+                    <a href="javascript:void(0)" class="time-slot">Hoje, 19:00 (2D)</a>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control prev" onclick="mudarSlide(-1)">&lt;</button>
+        <button class="carousel-control next" onclick="mudarSlide(1)">&gt;</button>
+    </section>
+
+    <section id="programacao" class="programming-section">
+
+        <h2>Programação Completa:</h2>
+
+        <div class="programming-grid" id="programming-grid">
+
+            <div class="movie-card" onclick="abrirFilme('Psicose, 1960')">
+                <img src="Imgs/Psicose 1960 - Poster.jpg" alt="Psicose, 1960">
+                <div class="movie-card-content">
+                    <h3>Psicose, 1960</h3>
+                    <p>Uma fugitiva se hospeda no motel do reservado Norman Bates, descobrindo os segredos mortais de sua mãe e do lugar.</p>
+                </div>
+                <div class="movie-card-bottom">
+                    <img src="Imgs/Psicose 1960 - Poster.jpg" alt="Psicose, 1960 (base)">
+                </div>
+            </div>
+
+            <div class="movie-card" onclick="abrirFilme('O Mágico de Oz, 1939')">
+                <img src="imgs/O Mágico de Oz 1939 - Poster.jpg" alt="O Mágico de Oz, 1939">
+                <div class="movie-card-content">
+                    <h3>O Mágico de Oz, 1939</h3>
+                    <p>A jovem Dorothy é levada por um ciclone para uma terra mágica onde busca um mago para ajudá-la a voltar para casa.</p>
+                </div>
+                <div class="movie-card-bottom">
+                    <img src="imgs/O Mágico de Oz 1939 - Poster.jpg" alt="O Mágico de Oz, 1939 (base)">
+                </div>
+            </div>
+
+            <div class="movie-card" onclick="abrirFilme('Frankenstein, 1931')">
+                <img src="imgs/Frankenstein 1931 - Poster.jpg" alt="Frankenstein, 1931">
+                <div class="movie-card-content">
+                    <h3>Frankenstein, 1931</h3>
+                    <p>Um cientista cria vida a partir de partes de corpos, mas o monstro resultante é rejeitado e aterroriza a população.</p>
+                </div>
+                <div class="movie-card-bottom">
+                    <img src="imgs/Frankenstein 1931 - Poster.jpg" alt="Frankenstein, 1931 (base)">
+                </div>
+            </div>
+
+            <div class="movie-card" onclick="abrirFilme('O Bebê de Rosemary, 1968')">
+                <img src="Imgs/O Bebê de Rosemary 1968 - Poster.jpg" alt="O Bebê de Rosemary, 1968">
+                <div class="movie-card-content">
+                    <h3>O Bebê de Rosemary, 1968</h3>
+                    <p>Uma mulher grávida em um novo apartamento suspeita que seus vizinhos, e o marido, têm planos satânicos para seu bebê</p>
+                </div>
+                <div class="movie-card-bottom">
+                    <img src="Imgs/O Bebê de Rosemary 1968 - Poster.jpg" alt="O Bebê de Rosemary, 1968 (base)">
+                </div>
+            </div>
+
+            <div class="movie-card" onclick="abrirFilme('O Exorcista, 1973')">
+                <img src="Imgs/O Exorcista 1973 - Poster.jpg" alt="O Exorcista, 1973">
+                <div class="movie-card-content">
+                    <h3>O Exorcista, 1973</h3>
+                    <p>Dois padres enfrentam uma possessão demoníaca violenta para salvar uma menina de 12 anos em Georgetown.</p>
+                </div>
+                <div class="movie-card-bottom">
+                    <img src="Imgs/O Exorcista 1973 - Poster.jpg" alt="O Exorcista, 1973 (base)">
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- CHATBOT  -->
+<button id="chat-launcher" onclick="toggleChat()">
+        <span>?</span>
+    </button>
+
+    <div id="chat-window" class="hidden">
+        <div class="chat-header">
+            <div class="header-title">
+                <span class="bot-avatar">CR</span>
+                <span>Cine Roxo Expert</span>
+            </div>
+            <button class="close-btn" onclick="toggleChat()">&#10005;</button>
+        </div>
+
+        <div id="chat-messages" class="chat-body">
+            </div>
+
+        <div id="chat-options-container" class="chat-footer">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
